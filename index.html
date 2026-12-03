@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101820"><meta name="description" content="Identity Forge — create polished student and employee ID cards. A project by Deepika."><title>Identity Forge — ID Card Studio by Deepika</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header class="topbar"><a class="brand" href="#"><span class="brand-symbol">IF<span>↗</span></span><span>IDENTITY<span class="brand-muted">FORGE</span><small>PRECISION ID CARD STUDIO</small></span></a><div class="top-meta"><span class="live-dot"></span> LOCAL WORKSPACE <i>•</i> BY DEEPIKA</div><button class="mobile-menu" id="mobile-menu" aria-label="Toggle navigation">☰</button></header>
+<div class="app-shell">
+<aside class="sidebar"><div class="side-label">WORKSPACE</div><a class="side-link active" href="#studio"><span>▦</span> Card Studio</a><a class="side-link" href="#guide"><span>⌘</span> Quick Guide</a><div class="side-bottom"><div class="side-label">PROJECT</div><div class="version">IDENTITY FORGE<br><b>VERSION 1.0</b></div><div class="creator-mark">D<span>.</span></div></div></aside>
+<main class="main" id="studio">
+<div class="page-heading"><div><p class="eyebrow">DESIGN WORKSPACE / 001</p><h1>Make an<br><em>impression.</em></h1><p class="subhead">Build a clean, professional identity card in a few steps. Your preview updates as you create.</p></div><div class="heading-stamp"><span>IF</span><small>DESIGN<br>TOOLKIT</small></div></div>
+<div class="studio-grid">
+<section class="editor">
+<div class="panel-head"><div><span class="step-tag">01 / DETAILS</span><h2>Card information</h2></div><span class="required">* REQUIRED FIELDS</span></div>
+<div class="field-row"><label for="mode">CARD CATEGORY</label><div class="segmented"><button type="button" class="mode active" data-mode="student">STUDENT</button><button type="button" class="mode" data-mode="employee">EMPLOYEE</button></div></div>
+<div class="fields">
+<div class="field"><label for="name">FULL NAME *</label><input id="name" maxlength="34" placeholder="e.g. Alex Morgan" value="Alex Morgan"></div>
+<div class="field"><label for="idno">IDENTIFICATION NUMBER *</label><input id="idno" maxlength="24" placeholder="e.g. STU-2026-014" value="STU-2026-014"></div>
+<div class="field"><label for="org">INSTITUTION / ORGANISATION</label><input id="org" maxlength="38" placeholder="Organisation name" value="NORTHRIDGE INSTITUTE"></div>
+<div class="field"><label for="role">COURSE / DESIGNATION</label><input id="role" maxlength="34" placeholder="e.g. Computer Science" value="COMPUTER SCIENCE"></div>
+<div class="field"><label for="valid">VALID THROUGH</label><input id="valid" maxlength="18" placeholder="e.g. JUN 2027" value="JUN 2027"></div>
+<div class="field"><label for="blood">BLOOD GROUP (OPTIONAL)</label><select id="blood"><option value="">Not specified</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option></select></div>
+<div class="field full"><label for="photo">PROFILE PHOTOGRAPH</label><div class="upload"><input type="file" id="photo" accept="image/*"><span>＋</span><div><b>Upload a photograph</b><small>JPG or PNG · stored only in this browser preview</small></div></div></div>
+</div>
+<div class="panel-head second-head"><div><span class="step-tag">02 / APPEARANCE</span><h2>Visual settings</h2></div></div>
+<div class="field-row"><label>COLOUR SYSTEM</label><div class="swatches"><button class="swatch active" data-color="blue" aria-label="Blue theme"></button><button class="swatch" data-color="amber" aria-label="Amber theme"></button><button class="swatch" data-color="violet" aria-label="Violet theme"></button><button class="swatch" data-color="mono" aria-label="Monochrome theme"></button></div></div>
+<div class="field-row"><label for="accent">CARD ACCENT</label><select id="accent"><option value="standard">Standard layout</option><option value="compact">Compact layout</option></select></div>
+<div class="editor-actions"><button id="reset" class="button secondary">RESET FORM ↺</button><button id="download" class="button primary">EXPORT FRONT PNG ↗</button></div>
+<p class="status" id="status" aria-live="polite">Preview is ready. Edit any field to update your card.</p>
+</section>
+<section class="preview-area">
+<div class="preview-head"><div><span class="step-tag">03 / LIVE OUTPUT</span><h2>Card preview</h2></div><div class="view-switch"><button class="view active" data-view="front">FRONT</button><button class="view" data-view="back">BACK</button></div></div>
+<div class="card-stage">
+<div class="id-card theme-blue" id="id-card">
+<div class="card-top"><div class="card-brand"><span class="mini-mark">N</span><span id="org-preview">NORTHRIDGE INSTITUTE<small>IDENTITY & ACCESS</small></span></div><span class="card-type" id="type-preview">STUDENT</span></div>
+<div class="front-content" id="front-content"><div class="portrait" id="portrait"><span>AM</span></div><div class="person-data"><small>IDENTITY HOLDER</small><h3 id="name-preview">Alex Morgan</h3><p id="role-preview">COMPUTER SCIENCE</p><div class="id-number"><small>ID NUMBER</small><b id="id-preview">STU-2026-014</b></div><div class="valid-row"><span>VALID THROUGH</span><b id="valid-preview">JUN 2027</b></div></div></div>
+<div class="card-back" id="card-back"><div class="back-heading">IDENTITY VERIFICATION</div><div class="qr-visual" id="qr-visual"><span>▦</span><small>SCAN CODE</small></div><div class="back-info"><b id="back-org">NORTHRIDGE INSTITUTE</b><p>This card is issued to the named holder. If found, please return it to the issuing organisation.</p><div><span>HOLDER</span><strong id="back-name">Alex Morgan</strong></div><div><span>BLOOD GROUP</span><strong id="back-blood">—</strong></div></div><div class="signature">AUTHORISED SIGNATURE</div></div>
+<div class="card-bottom"><span>PROPERTY OF ISSUING ORGANISATION</span><span>DEEPIKA / IDENTITY FORGE</span></div>
+</div>
+<div class="preview-caption"><span>FIG. 01</span><span>LIVE PREVIEW · NOT AN OFFICIAL ID</span></div>
+<div class="output-actions"><button id="print">PRINT CARD ↗</button><button id="download-back">EXPORT BACK PNG ↗</button></div>
+</div>
+<div class="preview-note"><span>ⓘ</span><p>Preview is a design mock-up. QR-like graphic is decorative; this tool does not create a verifiable identity credential or connect to an institution database.</p></div>
+</section>
+</div>
+<section class="guide" id="guide"><span class="step-tag">QUICK GUIDE / 04</span><h2>From details to<br><em>done.</em></h2><div class="guide-steps"><div><b>01</b><strong>Enter details</strong><p>Add the holder's name, ID and organisation.</p></div><div><b>02</b><strong>Make it yours</strong><p>Choose a colour system and upload a portrait.</p></div><div><b>03</b><strong>Export</strong><p>Download the front or back as a PNG, or print.</p></div></div></section>
+<footer><a class="brand" href="#"><span class="brand-symbol">IF<span>↗</span></span><span>IDENTITY FORGE<small>PRECISION ID CARD STUDIO</small></span></a><span>DESIGNED & BUILT BY <b>DEEPIKA</b></span><a href="#studio">BACK TO STUDIO ↑</a></footer>
+</main></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script><script src="js/app.js"></script></body></html>
